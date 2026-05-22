@@ -1,0 +1,7 @@
+streamlit
+openai
+pymupdf
+python-dotenv
+pillow
+markdown
+reportlab
