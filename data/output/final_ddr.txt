@@ -1,0 +1,58 @@
+# PROPERTY ISSUE SUMMARY
+- The inspection records dampness/leakage related observations in Hall, Common Bedroom, Master Bedroom, Kitchen, Parking Area, Common Bathroom.
+- Tile joint gaps or tile hollowness are recorded in Common Bathroom, Master Bedroom Bathroom, Flat No. 203 Bathrooms.
+- External wall crack/duct related observations are recorded.
+- Thermal report contains 30 thermal readings with hotspots from 25.1 C to 28.8 C and coldspots from 20.1 C to 23.4 C.
+
+# AREA-WISE OBSERVATIONS
+| Area | Observation | Supporting Findings | Thermal Support | Image References |
+|---|---|---|---|---|
+| Hall | Observed dampness at the skirting level of Hall of Flat No. 103. | Inspection source: Summary table. Inspection page: 10. Photo references: Photo 1, Photo 2, Photo 3, Photo 4, Photo 5, Photo 6, Photo 7. Additional source wording: Dampness observed at skirting level of Hall. Also referenced on inspection page 3. | RB02380X.JPG on thermal page 1; hotspot 28.8 C; coldspot 23.4 C; area label Not Available | Inspection Photo 1; Inspection Photo 2; Inspection Photo 3; Thermal page 1: RB02380X.JPG |
+| Common Bathroom | Observed gaps between the tile joints of Common Bathroom of Flat No. 103. | Inspection source: Summary table. Inspection page: 10. Photo references: Photo 8, Photo 9, Photo 10, Photo 11, Photo 15, Photo 16, Photo 17, Photo 18, Photo 19, Photo 53, Photo 54, Photo 55, Photo 56, Photo 57. Additional source wording: Observed plumbing issue & gaps between the tile joints of Common Bathroom of Flat No. 103. Additional source wording: Tile hollowness observed in Common Bathroom. Also referenced on inspection page 3. Also referenced on inspection page 4. Also referenced on inspection page 6. | RB02386X.JPG on thermal page 2; hotspot 27.4 C; coldspot 22.4 C; area label Not Available | Inspection Photo 8; Inspection Photo 9; Inspection Photo 10; Thermal page 2: RB02386X.JPG |
+| Common Bedroom | Observed dampness at the skirting level of the Common Bedroom of Flat No. 103. | Inspection source: Summary table. Inspection page: 10. Additional source wording: Dampness observed at skirting level of Common Bedroom. Also referenced on inspection page 3. | RB02395X.JPG on thermal page 3; hotspot 27 C; coldspot 22 C; area label Not Available | Thermal page 3: RB02395X.JPG |
+| Master Bedroom | Observed dampness at the skirting level of Master Bedroom of Flat No. 103. | Inspection source: Summary table. Inspection page: 10. Photo references: Photo 20, Photo 21, Photo 22, Photo 23, Photo 24, Photo 25. Additional source wording: Dampness observed at skirting level of Master Bedroom. Also referenced on inspection page 4. | RB02402X.JPG on thermal page 4; hotspot 25.7 C; coldspot 20.7 C; area label Not Available | Inspection Photo 20; Inspection Photo 21; Inspection Photo 22; Thermal page 4: RB02402X.JPG |
+| Master Bedroom Bathroom | Observed gaps between the tile joints of Master Bedroom Bathroom of Flat No. 103. | Inspection source: Summary table. Inspection page: 10. Photo references: Photo 26, Photo 27, Photo 28, Photo 29, Photo 30, Photo 33, Photo 34, Photo 35, Photo 36, Photo 37. Additional source wording: Tile hollowness observed in Master Bedroom Bathroom. Also referenced on inspection page 4. Additional source wording: Master Bedroom Bathroom condition noted; exact defect description is Not Available. Also referenced on inspection page 5. | RB02403X.JPG on thermal page 5; hotspot 25.5 C; coldspot 20.5 C; area label Not Available | Inspection Photo 26; Inspection Photo 27; Inspection Photo 28; Thermal page 5: RB02403X.JPG |
+| Kitchen | Observed dampness at the skirting level of Kitchen of Flat No. 103. | Inspection source: Summary table. Inspection page: 10. Photo references: Photo 31, Photo 32. Additional source wording: Dampness observed at skirting level of Kitchen. Also referenced on inspection page 4. | RB02404X.JPG on thermal page 6; hotspot 25.8 C; coldspot 20.8 C; area label Not Available | Inspection Photo 31; Inspection Photo 32; Thermal page 6: RB02404X.JPG |
+| Master Bedroom | Observed dampness & efflorescence on the wall surface of Master Bedroom of Flat No. 103. | Inspection source: Summary table. Inspection page: 10. Photo references: Photo 38, Photo 39, Photo 40, Photo 41. Additional source wording: Master bedroom wall dampness. Also referenced on inspection page 5. | RB02405X.JPG on thermal page 7; hotspot 26.2 C; coldspot 21.2 C; area label Not Available | Inspection Photo 38; Inspection Photo 39; Inspection Photo 40; Thermal page 7: RB02405X.JPG |
+| External Wall | Observed cracks on the External wall of building near Master Bedroom of Flat No. 103. | Inspection source: Summary table. Inspection page: 10. Photo references: Photo 42, Photo 43, Photo 44, Photo 45, Photo 46, Photo 47, Photo 48. Additional source wording: External wall crack and duct issue observed near External Wall. Also referenced on inspection page 5. | RB02406X.JPG on thermal page 8; hotspot 26.5 C; coldspot 21.5 C; area label Not Available | Inspection Photo 42; Inspection Photo 43; Inspection Photo 44; Thermal page 8: RB02406X.JPG |
+| Parking Area | Observed leakage at the Parking ceiling below Flat No. 103. | Inspection source: Summary table. Inspection page: 10. Photo references: Photo 49, Photo 50, Photo 51, Photo 52. Additional source wording: Leakage/seepage observed in Parking Area. Also referenced on inspection page 5. | RB02392X.JPG on thermal page 9; hotspot 25.8 C; coldspot 20.8 C; area label Not Available | Inspection Photo 49; Inspection Photo 50; Inspection Photo 51; Thermal page 9: RB02392X.JPG |
+| Common Bathroom | Observed mild dampness at the ceiling of Common Bathroom of Flat No. 103. | Inspection source: Summary table. Inspection page: 10. Photo references: Photo 58. Additional source wording: Dampness observed at ceiling of Common Bathroom. Also referenced on inspection page 6. | RB02393X.JPG on thermal page 10; hotspot 25.9 C; coldspot 20.9 C; area label Not Available | Inspection Photo 58; Thermal page 10: RB02393X.JPG |
+| Flat No. 203 Bathrooms | Observed gap between tile joints of Common & Master Bedroom Bathrooms of Flat No. 203. | Inspection source: Summary table. Inspection page: 10. Photo references: Photo 59, Photo 60, Photo 61, Photo 62, Photo 63, Photo 64. Additional source wording: Open or gapped tile joints observed in Flat No. 203 Bathrooms. Also referenced on inspection page 6. | RB02394X.JPG on thermal page 11; hotspot 26 C; coldspot 21 C; area label Not Available | Inspection Photo 59; Inspection Photo 60; Inspection Photo 61; Thermal page 11: RB02394X.JPG |
+
+# PROBABLE ROOT CAUSE
+- Concealed plumbing leakage is a probable contributor because it is marked Yes in the checklist.
+- Open tile joints, tile hollowness, or damage below tiled flooring may be allowing water to travel below the surface.
+- External wall cracks, duct/opening issues, or weak external wall protection may be allowing moisture ingress.
+- Because leakage timing is recorded as all time, the source may not be limited to rain exposure.
+
+# SEVERITY ASSESSMENT
+| Issue | Severity Level | Reasoning |
+|---|---|---|
+| Multi-area dampness/leakage | High | Multiple affected areas are recorded, and the checklist indicates leakage timing/plumbing concerns where available. |
+| Bathroom/tile joint defects | Moderate | Open joints and hollowness can let moisture enter below the tile finish, but the source text does not provide destructive testing results. |
+| External wall cracks or openings | High | External crack condition is marked Moderate and external wall defects can keep feeding interior dampness if left untreated. |
+| Ceiling/parking seepage | Moderate | Ceiling or parking leakage is recorded, but exact source confirmation and moisture depth are Not Available. |
+
+# RECOMMENDED ACTIONS
+1. Trace and repair concealed plumbing/fixture leakage before starting cosmetic repairs.
+2. Repair open tile joints, hollow tiles, and Nahani trap or floor junction gaps using suitable waterproof grouting/sealing.
+3. Seal external wall cracks, duct openings, and pipe penetrations; treat external wall growth or weak coating where observed.
+4. Allow affected walls/ceilings to dry, remove loose paint/plaster where needed, and finish only after the water source is resolved.
+5. Use moisture meter or follow-up thermal verification after repairs to confirm that concealed moisture has reduced.
+6. Record missing measurements, exact crack dimensions, and room-wise thermal labels in the next inspection cycle.
+
+# ADDITIONAL NOTES
+- This DDR is generated only from the provided Inspection Report and Thermal Report.
+- The output avoids adding facts that are not present in the supplied documents.
+- The thermal document provides page-wise readings and image names, but room/area labels are Not Available in the extracted thermal text.
+- Conflicts: No clear conflict was found between the provided inspection and thermal text.
+
+# MISSING OR UNCLEAR INFORMATION
+- Customer name: Not Available.
+- Mobile number: Not Available.
+- Email: Not Available.
+- Address: Not Available.
+- Thermal image room/area labels: Not Available.
+- Exact moisture meter readings: Not Available.
+- Exact crack dimensions/depths: Not Available.
+- Invasive testing or destructive verification: Not Available.
